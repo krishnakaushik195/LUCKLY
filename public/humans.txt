@@ -1,0 +1,8 @@
+/* TEAM */
+Designed & Developed by Kaushik AI Labs — https://www.kaushikailabs.com
+
+/* CLIENT */
+Lucky Food Court, Tuni — Opposite Raja Grounds, S. Annavaram Road, Tuni, Andhra Pradesh
+
+/* SITE */
+Built with: React, Three.js, GSAP, Framer Motion, Vite
